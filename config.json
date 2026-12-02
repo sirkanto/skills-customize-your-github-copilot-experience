@@ -72,6 +72,20 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "python-lists-dictionaries",
+      "title": "Python Lists and Dictionaries",
+      "description": "Practice storing, accessing, and updating data with Python lists and dictionaries.",
+      "path": "assignments/python-lists-dictionaries",
+      "dueDate": "2026-12-09",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter-code.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
